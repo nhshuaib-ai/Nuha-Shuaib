@@ -42,7 +42,7 @@ I enjoy combining analytical thinking with creativity to turn ideas into useful 
 * Visual Identity
 * Social Media Design
 * UI/UX Design
-* Adobe Creative Tools
+* Figma
 
 ---
 
